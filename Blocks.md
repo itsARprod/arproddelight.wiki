@@ -1,7 +1,7 @@
 ## Frying Basket
 <img width="172" height="210" alt="image" src="https://github.com/user-attachments/assets/64453da6-a598-4ba1-893c-c80b66601aef" />
 
-The **Frying Basket** is used for the Deep Frying recipe. 
+The **Frying Basket** is used for the [Deep Frying](https://github.com/itsARprod/arproddelight/wiki/Recipe-Types#deep-frying) recipe. 
 To function, it must be:
 * placed directly above a Basin (`create:basin`) (which is its only valid supporting block),
 * which contains the required ingredients,
